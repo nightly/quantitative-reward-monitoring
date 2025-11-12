@@ -14,6 +14,8 @@ To be added
 2. Ensure GraphViz is installed on your system (used for export visualisations)
 3. Use requirements.txt with pip `pip install -r requirements.txt` or, preferably `uv sync` if you have Astral's uv installed
 
+# Code structure
+
 # Credits 
 Original code & ideas contributed by:
 - Jialue Xu
