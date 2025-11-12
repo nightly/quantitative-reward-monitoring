@@ -1,0 +1,50 @@
+[project]
+name = "quantitative-rewards-rl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "absl-py>=2.1.0",
+    "aquarel>=0.0.7",
+    "colorlog>=6.9.0",
+    "flloat>=0.3.0",
+    "gymnasium[box2d,classic-control,other]>=1.0.0",
+    "ipykernel>=6.29.5",
+    "ipympl>=0.9.6",
+    "ipywidgets>=8.1.5",
+    "loguru>=0.7.3",
+    "matplotlib>=3.10.0",
+    "nbconvert>=7.16.6",
+    "networkx>=3.4.2",
+    "numpy>=2.2.2",
+    "pandas>=2.2.3",
+    "papermill[all]>=2.6.0",
+    "pycolab>=1.2",
+    "pydot>=3.0.4",
+    "pygame>=2.6.1",
+    "pylogics>=0.2.1",
+    "pytest>=8.3.4",
+    "pythomata>=0.3.2",
+    "safety-gridworlds-gymnasium>=2.0.3",
+    "stable-baselines3[extra]>=2.5.0",
+    "swig>=4.3.0",
+    "torch>=2.5.1",
+    "torchvision>=0.20.1",
+    "tyro>=0.9.16",
+]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu128", marker = "platform_system == 'Windows'" },
+  { index = "pytorch-cu128", marker = "platform_system == 'Linux'" },
+]
+torchvision = [
+  { index = "pytorch-cu128", marker = "platform_system == 'Windows'" },
+  { index = "pytorch-cu128", marker = "platform_system == 'Linux'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
